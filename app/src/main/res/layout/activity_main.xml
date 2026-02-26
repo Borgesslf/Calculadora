@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mainLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/ios_bg"
+    android:padding="16dp">
+
+    <!-- DISPLAY -->
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="bottom|end"
+        android:text="@string/default_display"
+        android:textColor="@color/ios_white_text"
+        android:textSize="64sp"
+        android:padding="16dp"
+        android:fontFamily="sans-serif-light"/>
+
+    <!-- BOTÕES -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:rowCount="5"
+        android:columnCount="4">
+
+        <!-- Linha 1 -->
+        <Button android:id="@+id/btnAC" style="@style/GrayButton" android:text="@string/btn_ac"/>
+        <Button android:id="@+id/btnPlusMinus" style="@style/GrayButton" android:text="@string/btn_plus_minus"/>
+        <Button android:id="@+id/btnPercent" style="@style/GrayButton" android:text="@string/btn_percent"/>
+        <Button android:id="@+id/btnDivide" style="@style/OrangeButton" android:text="@string/btn_divide"/>
+
+        <!-- Linha 2 -->
+        <Button android:id="@+id/btn7" style="@style/DarkButton" android:text="@string/btn_7"/>
+        <Button android:id="@+id/btn8" style="@style/DarkButton" android:text="@string/btn_8"/>
+        <Button android:id="@+id/btn9" style="@style/DarkButton" android:text="@string/btn_9"/>
+        <Button android:id="@+id/btnMultiply" style="@style/OrangeButton" android:text="@string/btn_multiply"/>
+
+        <!-- Linha 3 -->
+        <Button android:id="@+id/btn4" style="@style/DarkButton" android:text="@string/btn_4"/>
+        <Button android:id="@+id/btn5" style="@style/DarkButton" android:text="@string/btn_5"/>
+        <Button android:id="@+id/btn6" style="@style/DarkButton" android:text="@string/btn_6"/>
+        <Button android:id="@+id/btnMinus" style="@style/OrangeButton" android:text="@string/btn_minus"/>
+
+        <!-- Linha 4 -->
+        <Button android:id="@+id/btn1" style="@style/DarkButton" android:text="@string/btn_1"/>
+        <Button android:id="@+id/btn2" style="@style/DarkButton" android:text="@string/btn_2"/>
+        <Button android:id="@+id/btn3" style="@style/DarkButton" android:text="@string/btn_3"/>
+        <Button android:id="@+id/btnPlus" style="@style/OrangeButton" android:text="@string/btn_plus"/>
+
+        <!-- Linha 5 -->
+        <Button
+            android:id="@+id/btn0"
+            style="@style/DarkButton"
+            android:text="@string/btn_0"
+            android:layout_columnSpan="2"/>
+
+        <Button android:id="@+id/btnDot" style="@style/DarkButton" android:text="@string/btn_dot"/>
+        <Button android:id="@+id/btnEqual" style="@style/OrangeButton" android:text="@string/btn_equal"/>
+
+        <Button android:id="@+id/btnV" style="@style/GrayButton" android:text="V"/>
+        <Button android:id="@+id/btnI" style="@style/GrayButton" android:text="I"/>
+        <Button android:id="@+id/btnR" style="@style/GrayButton" android:text="R"/>
+
+    </GridLayout>
+
+</LinearLayout>

@@ -1,0 +1,8 @@
+<resources>
+    <color name="ios_bg">#000000</color>
+    <color name="ios_dark_button">#333333</color>
+    <color name="ios_gray_button">#A5A5A5</color>
+    <color name="ios_orange_button">#FF9500</color>
+    <color name="ios_white_text">#FFFFFF</color>
+    <color name="ios_black_text">#000000</color>
+</resources>
